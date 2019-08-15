@@ -1,4 +1,7 @@
-Welcome to the Solution wiki!
+Esta aplicação tem como finalidade apresentar uma solução de micro-serviço baseada em Rest API, desenvolvida em Java.
 
-**_Post_**
-> {"firstName":"", "lastName":"", "age":0}
+Baseando-se em:
+* Modelo Canonical.
+* Eventos da aplicação.
+* Log de transação.
+* Repositório NEXUS.
